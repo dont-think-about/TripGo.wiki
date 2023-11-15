@@ -9,5 +9,5 @@
 ## 📷 View
 <details>
     <summary>Image</summary>
-    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/2f11229e-758b-4988-a8b1-0577e567cf02 "alt="KakaoTalk_20231115_210747801">
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/2f11229e-758b-4988-a8b1-0577e567cf02 "alt="KakaoTalk_20231115_210747801"width="300">
 </details>
