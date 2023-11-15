@@ -9,7 +9,7 @@
 ## 📷 View
 <details>
     <summary>Image</summary>
-    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/5cf995ed-7eda-49cd-8137-f3b932296336" alt="KakaoTalk_20231115_162751532">
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/5cf995ed-7eda-49cd-8137-f3b932296336" alt="KakaoTalk_20231115_162751532"width="300">
 </details>
 
 ---
@@ -20,9 +20,10 @@
 ## 📷 View
 <details>
     <summary>Image</summary>
-    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/0c27bb50-486e-4b92-8b03-43c8ad1a17c9 alt="KakaoTalk_20231115_204357601">
-    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/1391ab1a-ad4b-4821-b830-5fd7ba97aef6 alt="KakaoTalk_20231115_205156997">
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/0c27bb50-486e-4b92-8b03-43c8ad1a17c9" alt="KakaoTalk_20231115_204357601" width="300">
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/1391ab1a-ad4b-4821-b830-5fd7ba97aef6" alt="KakaoTalk_20231115_205156997" width="300">
 </details>
+
 
 
 
