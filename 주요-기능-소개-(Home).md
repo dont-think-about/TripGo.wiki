@@ -24,6 +24,17 @@
 
 ## ✔️ 전국 관광지
 - RecyclerView를 통해 전국의 지역별 관광지를 보여준다.
+
+---
+
+## 📷 View
+<details>
+    <summary>Image</summary>
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/1c595112-3847-4dcc-971e-0c5f1f499001" alt="KakaoTalk_20231115_212439968" width="300">
+    <img src="https://github.com/dont-think-about/TripGo/assets/139090280/08a6393f-61df-44ae-b889-5fba6684d2d8" alt="KakaoTalk_20231115_212439968_01" width="300">
+</details>
+
+
  
 
 
